@@ -1,4 +1,5 @@
 import express from "express";
+import { analysisRouter } from "./analysis.js";
 import { documentsRouter } from "./documents.js";
 
 const app = express();
@@ -11,6 +12,7 @@ app.get("/health", (_req, res) => {
 });
 
 app.use("/api/documents", documentsRouter);
+app.use("/api/analysis", analysisRouter);
 
 app.listen(port, (error) => {
   if (error) throw error;
