@@ -1,0 +1,9 @@
+PURCHASE ORDER PO-1042
+Order date: 01/03/2024
+Buyer: Sharma Retail Pvt Ltd
+Buyer PAN: AAACS1234K
+Supplier: Acme Traders
+Supplier GSTIN: 27ABCDE1234F1Z5
+10 office chairs at ₹4,500 each
+Total amount: ₹45,000
+Delivery due date: 15/03/2024
